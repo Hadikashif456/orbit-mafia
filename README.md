@@ -1,3 +1,9 @@
+## 🌐 Live Demo
+
+**[orbit-mafia-jmdu.vercel.app](https://orbit-mafia-jmdu.vercel.app/)** — live frontend on Vercel. Crew Board, Astronaut Detail, Risk Alert + AI Copilot, and Mission Replay. Backend runs separately, see Quick Start below to run it locally.
+
+---
+
 <div align="center">
 
 <img src="assets/banner.svg" alt="Orbit Mafia animated ASCII banner" width="100%">
